@@ -1,0 +1,45 @@
+{
+  "correct": 62,
+  "wrong": 8,
+  "abstention": 27,
+  "error": 3,
+  "total": 100,
+  "accuracy": 0.62,
+  "block_uses": 15,
+  "block_hits": {
+    "whole-dollar-final-comparison": 14,
+    "section-68-a2-controlling-reduction-whole-dollar": 1
+  },
+  "compile_repairs": 9,
+  "compile_failures": 3,
+  "policy_uses": {
+    "block:whole-dollar-final-comparison": 14,
+    "guidance:extract-independent-family-relationship": 1,
+    "guidance:extract-marital-status-at-statutory-checkpoint": 3,
+    "guidance:extract-surviving-spouse-from-qualifying-chronology": 2,
+    "guidance:extract-established-legal-status-or-entitlement": 8,
+    "guidance:extract-operative-income-for-agi-comparison": 3,
+    "guidance:extract-phaseout-steps-from-full-exemption": 1,
+    "guidance:extract-principal-residence-window": 1,
+    "guidance:extract-institution-type-in-statutory-role": 2,
+    "block:section-68-a2-controlling-reduction-whole-dollar": 1
+  },
+  "cases_with_policy": 28,
+  "include_pending": true,
+  "active_policy_uses": {
+    "block:whole-dollar-final-comparison": 14,
+    "guidance:extract-independent-family-relationship": 1,
+    "guidance:extract-marital-status-at-statutory-checkpoint": 3,
+    "guidance:extract-surviving-spouse-from-qualifying-chronology": 2,
+    "guidance:extract-established-legal-status-or-entitlement": 8
+  },
+  "pending_policy_uses": {
+    "guidance:extract-operative-income-for-agi-comparison": 3,
+    "guidance:extract-phaseout-steps-from-full-exemption": 1,
+    "guidance:extract-principal-residence-window": 1,
+    "guidance:extract-institution-type-in-statutory-role": 2,
+    "block:section-68-a2-controlling-reduction-whole-dollar": 1
+  },
+  "cases_with_pending_policy": 7,
+  "extract_repairs": 8
+}
